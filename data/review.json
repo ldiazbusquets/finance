@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T04:18:23Z",
- "today": "2026-11-28",
+ "updated": "2026-12-01T11:15:20Z",
+ "today": "2026-12-01",
  "rules": {
   "band": 0.15,
   "near": 0.03,
@@ -16,11 +16,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 552.72,
-   "now": 424.54,
-   "asof": "2026-11-27",
-   "move": -0.2319,
+   "now": 427.78,
+   "asof": "2026-11-30",
+   "move": -0.226,
    "call_now": "Buy",
-   "rel_now": 0.2726,
+   "rel_now": 0.2629,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-04",
@@ -48,51 +48,19 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 1560.54,
-   "now": 1325.82,
-   "asof": "2026-11-27",
-   "move": -0.1504,
+   "now": 1316.13,
+   "asof": "2026-11-30",
+   "move": -0.1566,
    "call_now": "Buy",
-   "rel_now": 0.1509,
+   "rel_now": 0.1593,
    "flags": [
     [
      "price",
-     "Price down 15% since the report"
+     "Price down 16% since the report"
     ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Buy, not Hold"
-    ]
-   ]
-  },
-  {
-   "t": "CAT",
-   "name": "Caterpillar",
-   "page": "reports/caterpillar.html",
-   "call": "Hold",
-   "rated": "2026-10-22",
-   "price": 703.84,
-   "now": 561.74,
-   "asof": "2026-11-27",
-   "move": -0.2019,
-   "call_now": "Buy",
-   "rel_now": 0.1532,
-   "filing": {
-    "form": "10-Q",
-    "date": "2026-11-04",
-    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
-   },
-   "flags": [
-    [
-     "price",
-     "Price down 20% since the report"
-    ],
-    [
-     "rating",
-     "At today&rsquo;s price the rule gives Buy, not Hold"
-    ],
-    [
-     "results",
-     "New 10-Q filed 2026-11-04, after the report"
     ]
    ]
   },
@@ -103,11 +71,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 255.21,
-   "now": 238.1,
-   "asof": "2026-11-27",
-   "move": -0.067,
+   "now": 239.7,
+   "asof": "2026-11-30",
+   "move": -0.0608,
    "call_now": "Buy",
-   "rel_now": 0.1708,
+   "rel_now": 0.163,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-09",
@@ -131,21 +99,17 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 890.33,
-   "now": 735.31,
-   "asof": "2026-11-27",
-   "move": -0.1741,
+   "now": 776.26,
+   "asof": "2026-11-30",
+   "move": -0.1281,
    "call_now": "Hold",
-   "rel_now": -0.0507,
+   "rel_now": -0.1008,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm"
    },
    "flags": [
-    [
-     "price",
-     "Price down 17% since the report"
-    ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Hold, not Sell"
@@ -163,21 +127,17 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 324.22,
-   "now": 274.96,
-   "asof": "2026-11-27",
-   "move": -0.1519,
+   "now": 295.16,
+   "asof": "2026-11-30",
+   "move": -0.0896,
    "call_now": "Buy",
-   "rel_now": 0.2993,
+   "rel_now": 0.2104,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-29",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
    },
    "flags": [
-    [
-     "price",
-     "Price down 15% since the report"
-    ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Buy, not Hold"
@@ -195,11 +155,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 38.81,
-   "now": 30.39,
-   "asof": "2026-11-27",
-   "move": -0.217,
+   "now": 30.7,
+   "asof": "2026-11-30",
+   "move": -0.209,
    "call_now": "Buy",
-   "rel_now": 0.2768,
+   "rel_now": 0.2639,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-05",
@@ -208,7 +168,7 @@
    "flags": [
     [
      "price",
-     "Price down 22% since the report"
+     "Price down 21% since the report"
     ],
     [
      "rating",
@@ -227,11 +187,11 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 697.52,
-   "now": 628.96,
-   "asof": "2026-11-27",
-   "move": -0.0983,
+   "now": 633.47,
+   "asof": "2026-11-30",
+   "move": -0.0918,
    "call_now": "Buy",
-   "rel_now": 0.2375,
+   "rel_now": 0.2287,
    "flags": [
     [
      "rating",
@@ -246,17 +206,21 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 201.72,
-   "now": 172.17,
-   "asof": "2026-11-27",
-   "move": -0.1465,
+   "now": 168.39,
+   "asof": "2026-11-30",
+   "move": -0.1652,
    "call_now": "Hold",
-   "rel_now": -0.0828,
+   "rel_now": -0.0622,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
    },
    "flags": [
+    [
+     "price",
+     "Price down 17% since the report"
+    ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Hold, not Sell"
@@ -274,11 +238,11 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 1378.22,
-   "now": 85.36,
-   "asof": "2026-11-27",
-   "move": -0.9381,
+   "now": 89.83,
+   "asof": "2026-11-30",
+   "move": -0.9348,
    "call_now": "Buy",
-   "rel_now": 12.0013,
+   "rel_now": 11.3544,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -287,7 +251,7 @@
    "flags": [
     [
      "price",
-     "Price down 94% since the report"
+     "Price down 93% since the report"
     ],
     [
      "rating",
@@ -306,47 +270,19 @@
    "call": "Sell",
    "rated": "2026-10-29",
    "price": 242.94,
-   "now": 178.71,
-   "asof": "2026-11-27",
-   "move": -0.2644,
+   "now": 187.74,
+   "asof": "2026-11-30",
+   "move": -0.2272,
    "call_now": "Hold",
-   "rel_now": 0.0826,
+   "rel_now": 0.0306,
    "flags": [
     [
      "price",
-     "Price down 26% since the report"
+     "Price down 23% since the report"
     ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Hold, not Sell"
-    ]
-   ]
-  },
-  {
-   "t": "XOM",
-   "name": "ExxonMobil",
-   "page": "reports/exxonmobil.html",
-   "call": "Sell",
-   "rated": "2026-10-22",
-   "price": 178.19,
-   "now": 160.18,
-   "asof": "2026-11-27",
-   "move": -0.1011,
-   "call_now": "Hold",
-   "rel_now": -0.145,
-   "filing": {
-    "form": "10-Q",
-    "date": "2026-11-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm"
-   },
-   "flags": [
-    [
-     "rating",
-     "At today&rsquo;s price the rule gives Hold, not Sell"
-    ],
-    [
-     "results",
-     "New 10-Q filed 2026-11-02, after the report"
     ]
    ]
   },
@@ -357,11 +293,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 262.63,
-   "now": 254.12,
-   "asof": "2026-11-27",
-   "move": -0.0324,
+   "now": 258.74,
+   "asof": "2026-11-30",
+   "move": -0.0148,
    "call_now": "Hold",
-   "rel_now": -0.0879,
+   "rel_now": -0.1042,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -381,11 +317,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 135.79,
-   "now": 153.76,
-   "asof": "2026-11-27",
-   "move": 0.1323,
+   "now": 152.53,
+   "asof": "2026-11-30",
+   "move": 0.1233,
    "call_now": "Hold",
-   "rel_now": -0.0615,
+   "rel_now": -0.0539,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
@@ -405,11 +341,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 396.3,
-   "now": 363.48,
-   "asof": "2026-11-27",
-   "move": -0.0828,
+   "now": 366.46,
+   "asof": "2026-11-30",
+   "move": -0.0753,
    "call_now": "Buy",
-   "rel_now": 0.3453,
+   "rel_now": 0.3344,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-06",
@@ -429,11 +365,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 190.47,
-   "now": 167.24,
-   "asof": "2026-11-27",
-   "move": -0.122,
+   "now": 171.02,
+   "asof": "2026-11-30",
+   "move": -0.1021,
    "call_now": "Buy",
-   "rel_now": 0.6912,
+   "rel_now": 0.6538,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-27",
@@ -447,23 +383,59 @@
    ]
   },
   {
+   "t": "CAT",
+   "name": "Caterpillar",
+   "page": "reports/caterpillar.html",
+   "call": "Hold",
+   "rated": "2026-10-22",
+   "price": 703.84,
+   "now": 572.28,
+   "asof": "2026-11-30",
+   "move": -0.1869,
+   "call_now": "Hold",
+   "rel_now": 0.132,
+   "filing": {
+    "form": "10-Q",
+    "date": "2026-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm"
+   },
+   "flags": [
+    [
+     "price",
+     "Price down 19% since the report"
+    ],
+    [
+     "near",
+     "Within 3 points of the Buy line at today&rsquo;s price"
+    ],
+    [
+     "results",
+     "New 10-Q filed 2026-11-04, after the report"
+    ]
+   ]
+  },
+  {
    "t": "FLY",
    "name": "Firefly Aerospace",
    "page": "reports/firefly.html",
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 17.41,
-   "now": 19.44,
-   "asof": "2026-11-27",
-   "move": 0.1166,
+   "now": 20.06,
+   "asof": "2026-11-30",
+   "move": 0.1522,
    "call_now": "Buy",
-   "rel_now": 0.6814,
+   "rel_now": 0.6294,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-10",
     "url": "https://www.sec.gov/Archives/edgar/data/1860160/000186016026000031/fly-20260930.htm"
    },
    "flags": [
+    [
+     "price",
+     "Price up 15% since the report"
+    ],
     [
      "results",
      "New 10-Q filed 2026-11-10, after the report"
@@ -477,11 +449,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 350.755,
-   "now": 363.36,
-   "asof": "2026-11-27",
-   "move": 0.0359,
+   "now": 363.08,
+   "asof": "2026-11-30",
+   "move": 0.0351,
    "call_now": "Buy",
-   "rel_now": 0.3888,
+   "rel_now": 0.3899,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -501,11 +473,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 335.26,
-   "now": 322.96,
-   "asof": "2026-11-27",
-   "move": -0.0367,
+   "now": 322.31,
+   "asof": "2026-11-30",
+   "move": -0.0386,
    "call_now": "Buy",
-   "rel_now": 0.3215,
+   "rel_now": 0.3242,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
@@ -525,11 +497,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 248.77,
-   "now": 266.09,
-   "asof": "2026-11-27",
-   "move": 0.0696,
+   "now": 267.41,
+   "asof": "2026-11-30",
+   "move": 0.0749,
    "call_now": "Buy",
-   "rel_now": 1.208,
+   "rel_now": 1.1971,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-29",
@@ -549,17 +521,21 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 521.08,
-   "now": 492.85,
-   "asof": "2026-11-27",
-   "move": -0.0542,
+   "now": 487.2,
+   "asof": "2026-11-30",
+   "move": -0.065,
    "call_now": "Hold",
-   "rel_now": 0.1177,
+   "rel_now": 0.1307,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
    },
    "flags": [
+    [
+     "near",
+     "Within 3 points of the Buy line at today&rsquo;s price"
+    ],
     [
      "results",
      "New 10-Q filed 2026-10-28, after the report"
@@ -573,11 +549,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 425.06,
-   "now": 351.41,
-   "asof": "2026-11-27",
-   "move": -0.1733,
+   "now": 355.13,
+   "asof": "2026-11-30",
+   "move": -0.1645,
    "call_now": "Buy",
-   "rel_now": 1.1789,
+   "rel_now": 1.1561,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
@@ -586,7 +562,7 @@
    "flags": [
     [
      "price",
-     "Price down 17% since the report"
+     "Price down 16% since the report"
     ],
     [
      "results",
@@ -601,11 +577,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 414.26,
-   "now": 429.56,
-   "asof": "2026-11-27",
-   "move": 0.0369,
+   "now": 428.75,
+   "asof": "2026-11-30",
+   "move": 0.035,
    "call_now": "Hold",
-   "rel_now": -0.0107,
+   "rel_now": -0.0089,
    "filing": {
     "form": "10-K",
     "date": "2026-11-05",
@@ -619,21 +595,49 @@
    ]
   },
   {
+   "t": "XOM",
+   "name": "ExxonMobil",
+   "page": "reports/exxonmobil.html",
+   "call": "Sell",
+   "rated": "2026-10-22",
+   "price": 178.19,
+   "now": 161.5,
+   "asof": "2026-11-30",
+   "move": -0.0937,
+   "call_now": "Sell",
+   "rel_now": -0.152,
+   "filing": {
+    "form": "10-Q",
+    "date": "2026-11-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm"
+   },
+   "flags": [
+    [
+     "near",
+     "Within 3 points of the Sell line at today&rsquo;s price"
+    ],
+    [
+     "results",
+     "New 10-Q filed 2026-11-02, after the report"
+    ]
+   ]
+  },
+  {
    "t": "MU",
    "name": "Micron Technology",
    "page": "reports/micron.html",
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 913.67,
-   "now": 646.95,
-   "asof": "2026-11-27",
-   "move": -0.2919,
+   "now": 690.46,
+   "asof": "2026-11-30",
+   "move": -0.2443,
    "call_now": "Buy",
-   "rel_now": 0.6258,
+   "rel_now": 0.5234,
    "flags": [
     [
      "price",
-     "Price down 29% since the report"
+     "Price down 24% since the report"
     ]
    ]
   },
@@ -644,11 +648,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 216.47,
-   "now": 150.49,
-   "asof": "2026-11-27",
-   "move": -0.3048,
+   "now": 152.55,
+   "asof": "2026-11-30",
+   "move": -0.2953,
    "call_now": "Buy",
-   "rel_now": 0.9309,
+   "rel_now": 0.9049,
    "flags": [
     [
      "price",
@@ -663,15 +667,15 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 162.57,
-   "now": 133.59,
-   "asof": "2026-11-27",
-   "move": -0.1783,
+   "now": 137.92,
+   "asof": "2026-11-30",
+   "move": -0.1516,
    "call_now": "Buy",
-   "rel_now": 0.5886,
+   "rel_now": 0.5387,
    "flags": [
     [
      "price",
-     "Price down 18% since the report"
+     "Price down 15% since the report"
     ]
    ]
   },
@@ -682,11 +686,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 323.24,
-   "now": 312.34,
-   "asof": "2026-11-27",
-   "move": -0.0337,
+   "now": 324.3,
+   "asof": "2026-11-30",
+   "move": 0.0033,
    "call_now": "Buy",
-   "rel_now": 0.8785,
+   "rel_now": 0.8092,
    "flags": []
   },
   {
@@ -696,11 +700,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 267.68,
-   "now": 275.51,
-   "asof": "2026-11-27",
-   "move": 0.0293,
+   "now": 270.96,
+   "asof": "2026-11-30",
+   "move": 0.0123,
    "call_now": "Hold",
-   "rel_now": 0.034,
+   "rel_now": 0.0514,
    "flags": []
   },
   {
@@ -710,11 +714,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 590.2,
-   "now": 605.88,
-   "asof": "2026-11-27",
-   "move": 0.0266,
+   "now": 610.65,
+   "asof": "2026-11-30",
+   "move": 0.0346,
    "call_now": "Buy",
-   "rel_now": 0.5836,
+   "rel_now": 0.5712,
    "flags": []
   },
   {
@@ -724,11 +728,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 552.53,
-   "now": 561.47,
-   "asof": "2026-11-27",
-   "move": 0.0162,
+   "now": 558.59,
+   "asof": "2026-11-30",
+   "move": 0.011,
    "call_now": "Buy",
-   "rel_now": 0.4829,
+   "rel_now": 0.4905,
    "flags": []
   },
   {
@@ -738,11 +742,11 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 194.745,
-   "now": 198.48,
-   "asof": "2026-11-27",
-   "move": 0.0192,
+   "now": 199.02,
+   "asof": "2026-11-30",
+   "move": 0.022,
    "call_now": "Hold",
-   "rel_now": 0.0958,
+   "rel_now": 0.0928,
    "flags": []
   },
   {
@@ -752,11 +756,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 131.69,
-   "now": 119.5,
-   "asof": "2026-11-27",
-   "move": -0.0926,
+   "now": 127.46,
+   "asof": "2026-11-30",
+   "move": -0.0321,
    "call_now": "Buy",
-   "rel_now": 0.5161,
+   "rel_now": 0.4214,
    "flags": []
   },
   {
@@ -766,11 +770,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 412.35,
-   "now": 353.34,
-   "asof": "2026-11-27",
-   "move": -0.1431,
+   "now": 365.37,
+   "asof": "2026-11-30",
+   "move": -0.1139,
    "call_now": "Buy",
-   "rel_now": 0.6446,
+   "rel_now": 0.5905,
    "flags": []
   }
  ]

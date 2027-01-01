@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T03:08:29Z",
- "today": "2026-12-30",
+ "updated": "2027-01-01T03:13:41Z",
+ "today": "2026-12-31",
  "rules": {
   "band": 0.15,
   "near": 0.03,
@@ -10,30 +10,34 @@
  },
  "rows": [
   {
-   "t": "AXON",
-   "name": "Axon Enterprise",
-   "page": "reports/axon.html",
-   "call": "Buy",
+   "t": "AMD",
+   "name": "Advanced Micro Devices",
+   "page": "reports/amd.html",
+   "call": "Hold",
    "rated": "2026-10-22",
-   "price": 396.3,
-   "now": 433.06,
-   "asof": "2026-12-30",
-   "move": 0.0928,
-   "call_now": "Hold",
-   "rel_now": 0.1292,
+   "price": 552.72,
+   "now": 466.37,
+   "asof": "2026-12-31",
+   "move": -0.1562,
+   "call_now": "Buy",
+   "rel_now": 0.1584,
    "filing": {
     "form": "10-Q",
-    "date": "2026-11-06",
-    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071242/axon-20260930.htm"
+    "date": "2026-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
    },
    "flags": [
     [
+     "price",
+     "Price down 16% since the report"
+    ],
+    [
      "rating",
-     "At today&rsquo;s price the rule gives Hold, not Buy"
+     "At today&rsquo;s price the rule gives Buy, not Hold"
     ],
     [
      "results",
-     "New 10-Q filed 2026-11-06, after the report"
+     "New 10-Q filed 2026-11-04, after the report"
     ]
    ]
   },
@@ -44,11 +48,11 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 890.33,
-   "now": 807.05,
-   "asof": "2026-12-30",
-   "move": -0.0935,
+   "now": 796.68,
+   "asof": "2026-12-31",
+   "move": -0.1052,
    "call_now": "Hold",
-   "rel_now": -0.1351,
+   "rel_now": -0.1238,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
@@ -72,11 +76,11 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 324.22,
-   "now": 282.05,
-   "asof": "2026-12-30",
-   "move": -0.1301,
+   "now": 281.25,
+   "asof": "2026-12-31",
+   "move": -0.1325,
    "call_now": "Buy",
-   "rel_now": 0.2667,
+   "rel_now": 0.2703,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-29",
@@ -100,11 +104,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 38.81,
-   "now": 32.31,
-   "asof": "2026-12-30",
-   "move": -0.1675,
+   "now": 31.8,
+   "asof": "2026-12-31",
+   "move": -0.1806,
    "call_now": "Buy",
-   "rel_now": 0.2009,
+   "rel_now": 0.2202,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-05",
@@ -113,7 +117,7 @@
    "flags": [
     [
      "price",
-     "Price down 17% since the report"
+     "Price down 18% since the report"
     ],
     [
      "rating",
@@ -132,11 +136,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 521.08,
-   "now": 462.17,
-   "asof": "2026-12-30",
-   "move": -0.1131,
+   "now": 457.31,
+   "asof": "2026-12-31",
+   "move": -0.1224,
    "call_now": "Buy",
-   "rel_now": 0.1919,
+   "rel_now": 0.2046,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
@@ -160,11 +164,11 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 1378.22,
-   "now": 85.55,
-   "asof": "2026-12-30",
-   "move": -0.9379,
+   "now": 83.77,
+   "asof": "2026-12-31",
+   "move": -0.9392,
    "call_now": "Buy",
-   "rel_now": 11.9724,
+   "rel_now": 12.2481,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -192,47 +196,19 @@
    "call": "Sell",
    "rated": "2026-10-29",
    "price": 242.94,
-   "now": 180.58,
-   "asof": "2026-12-30",
-   "move": -0.2567,
+   "now": 176.13,
+   "asof": "2026-12-31",
+   "move": -0.275,
    "call_now": "Hold",
-   "rel_now": 0.0714,
+   "rel_now": 0.0985,
    "flags": [
     [
      "price",
-     "Price down 26% since the report"
+     "Price down 28% since the report"
     ],
     [
      "rating",
      "At today&rsquo;s price the rule gives Hold, not Sell"
-    ]
-   ]
-  },
-  {
-   "t": "AMD",
-   "name": "Advanced Micro Devices",
-   "page": "reports/amd.html",
-   "call": "Hold",
-   "rated": "2026-10-22",
-   "price": 552.72,
-   "now": 473.05,
-   "asof": "2026-12-30",
-   "move": -0.1441,
-   "call_now": "Hold",
-   "rel_now": 0.1421,
-   "filing": {
-    "form": "10-Q",
-    "date": "2026-11-04",
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
-   },
-   "flags": [
-    [
-     "near",
-     "Within 3 points of the Buy line at today&rsquo;s price"
-    ],
-    [
-     "results",
-     "New 10-Q filed 2026-11-04, after the report"
     ]
    ]
   },
@@ -243,11 +219,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 262.63,
-   "now": 271.84,
-   "asof": "2026-12-30",
-   "move": 0.0351,
+   "now": 270.02,
+   "asof": "2026-12-31",
+   "move": 0.0281,
    "call_now": "Hold",
-   "rel_now": -0.1474,
+   "rel_now": -0.1416,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -271,11 +247,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 323.24,
-   "now": 393.69,
-   "asof": "2026-12-30",
-   "move": 0.2179,
+   "now": 386.85,
+   "asof": "2026-12-31",
+   "move": 0.1968,
    "call_now": "Buy",
-   "rel_now": 0.4903,
+   "rel_now": 0.5167,
    "filing": {
     "form": "10-K",
     "date": "2026-12-16",
@@ -284,7 +260,7 @@
    "flags": [
     [
      "price",
-     "Price up 22% since the report"
+     "Price up 20% since the report"
     ],
     [
      "results",
@@ -299,11 +275,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 135.79,
-   "now": 152.05,
-   "asof": "2026-12-30",
-   "move": 0.1197,
+   "now": 151.26,
+   "asof": "2026-12-31",
+   "move": 0.1139,
    "call_now": "Hold",
-   "rel_now": -0.0509,
+   "rel_now": -0.046,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-28",
@@ -317,17 +293,45 @@
    ]
   },
   {
+   "t": "AXON",
+   "name": "Axon Enterprise",
+   "page": "reports/axon.html",
+   "call": "Buy",
+   "rated": "2026-10-22",
+   "price": 396.3,
+   "now": 423.08,
+   "asof": "2026-12-31",
+   "move": 0.0676,
+   "call_now": "Buy",
+   "rel_now": 0.1558,
+   "filing": {
+    "form": "10-Q",
+    "date": "2026-11-06",
+    "url": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026071242/axon-20260930.htm"
+   },
+   "flags": [
+    [
+     "near",
+     "Within 3 points of the Buy line at today&rsquo;s price"
+    ],
+    [
+     "results",
+     "New 10-Q filed 2026-11-06, after the report"
+    ]
+   ]
+  },
+  {
    "t": "BA",
    "name": "Boeing",
    "page": "reports/boeing.html",
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 190.47,
-   "now": 160.59,
-   "asof": "2026-12-30",
-   "move": -0.1569,
+   "now": 158.98,
+   "asof": "2026-12-31",
+   "move": -0.1653,
    "call_now": "Buy",
-   "rel_now": 0.7612,
+   "rel_now": 0.779,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-27",
@@ -336,7 +340,7 @@
    "flags": [
     [
      "price",
-     "Price down 16% since the report"
+     "Price down 17% since the report"
     ],
     [
      "results",
@@ -351,11 +355,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 703.84,
-   "now": 574.12,
-   "asof": "2026-12-30",
-   "move": -0.1843,
+   "now": 567.74,
+   "asof": "2026-12-31",
+   "move": -0.1934,
    "call_now": "Hold",
-   "rel_now": 0.1284,
+   "rel_now": 0.141,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-04",
@@ -364,7 +368,7 @@
    "flags": [
     [
      "price",
-     "Price down 18% since the report"
+     "Price down 19% since the report"
     ],
     [
      "near",
@@ -383,11 +387,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 255.21,
-   "now": 270.99,
-   "asof": "2026-12-30",
-   "move": 0.0618,
+   "now": 267.2,
+   "asof": "2026-12-31",
+   "move": 0.047,
    "call_now": "Hold",
-   "rel_now": 0.0287,
+   "rel_now": 0.0433,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-09",
@@ -407,11 +411,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 17.41,
-   "now": 18.58,
-   "asof": "2026-12-30",
-   "move": 0.0672,
+   "now": 18.28,
+   "asof": "2026-12-31",
+   "move": 0.05,
    "call_now": "Buy",
-   "rel_now": 0.7592,
+   "rel_now": 0.788,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-10",
@@ -431,11 +435,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 350.755,
-   "now": 382.86,
-   "asof": "2026-12-30",
-   "move": 0.0915,
+   "now": 380.81,
+   "asof": "2026-12-31",
+   "move": 0.0857,
    "call_now": "Buy",
-   "rel_now": 0.3181,
+   "rel_now": 0.3252,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-30",
@@ -455,11 +459,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 335.26,
-   "now": 308.22,
-   "asof": "2026-12-30",
-   "move": -0.0807,
+   "now": 305.29,
+   "asof": "2026-12-31",
+   "move": -0.0894,
    "call_now": "Buy",
-   "rel_now": 0.3847,
+   "rel_now": 0.398,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
@@ -479,11 +483,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 248.77,
-   "now": 275.91,
-   "asof": "2026-12-30",
-   "move": 0.1091,
+   "now": 273.5,
+   "asof": "2026-12-31",
+   "move": 0.0994,
    "call_now": "Buy",
-   "rel_now": 1.1294,
+   "rel_now": 1.1482,
    "filing": {
     "form": "10-Q",
     "date": "2026-10-29",
@@ -503,11 +507,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 913.67,
-   "now": 698.22,
-   "asof": "2026-12-30",
-   "move": -0.2358,
+   "now": 680.03,
+   "asof": "2026-12-31",
+   "move": -0.2557,
    "call_now": "Buy",
-   "rel_now": 0.5064,
+   "rel_now": 0.5467,
    "filing": {
     "form": "10-Q",
     "date": "2026-12-18",
@@ -516,7 +520,7 @@
    "flags": [
     [
      "price",
-     "Price down 24% since the report"
+     "Price down 26% since the report"
     ],
     [
      "results",
@@ -531,11 +535,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 216.47,
-   "now": 136.67,
-   "asof": "2026-12-30",
-   "move": -0.3686,
+   "now": 134.85,
+   "asof": "2026-12-31",
+   "move": -0.377,
    "call_now": "Buy",
-   "rel_now": 1.1262,
+   "rel_now": 1.1549,
    "filing": {
     "form": "10-Q",
     "date": "2026-12-09",
@@ -544,7 +548,7 @@
    "flags": [
     [
      "price",
-     "Price down 37% since the report"
+     "Price down 38% since the report"
     ],
     [
      "results",
@@ -559,11 +563,11 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 201.72,
-   "now": 212.92,
-   "asof": "2026-12-30",
-   "move": 0.0555,
+   "now": 210.54,
+   "asof": "2026-12-31",
+   "move": 0.0437,
    "call_now": "Sell",
-   "rel_now": -0.2583,
+   "rel_now": -0.25,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
@@ -583,11 +587,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 425.06,
-   "now": 349.5,
-   "asof": "2026-12-30",
-   "move": -0.1778,
+   "now": 350.1,
+   "asof": "2026-12-31",
+   "move": -0.1764,
    "call_now": "Buy",
-   "rel_now": 1.1908,
+   "rel_now": 1.187,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-03",
@@ -611,11 +615,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 414.26,
-   "now": 443.11,
-   "asof": "2026-12-30",
-   "move": 0.0696,
+   "now": 434.24,
+   "asof": "2026-12-31",
+   "move": 0.0482,
    "call_now": "Hold",
-   "rel_now": -0.041,
+   "rel_now": -0.0214,
    "filing": {
     "form": "10-K",
     "date": "2026-11-05",
@@ -635,11 +639,11 @@
    "call": "Sell",
    "rated": "2026-10-22",
    "price": 178.19,
-   "now": 161.81,
-   "asof": "2026-12-30",
-   "move": -0.0919,
+   "now": 163.73,
+   "asof": "2026-12-31",
+   "move": -0.0811,
    "call_now": "Sell",
-   "rel_now": -0.1536,
+   "rel_now": -0.1636,
    "filing": {
     "form": "10-Q",
     "date": "2026-11-02",
@@ -663,15 +667,15 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 412.35,
-   "now": 341.38,
-   "asof": "2026-12-30",
-   "move": -0.1721,
+   "now": 339.09,
+   "asof": "2026-12-31",
+   "move": -0.1777,
    "call_now": "Buy",
-   "rel_now": 0.7023,
+   "rel_now": 0.7138,
    "flags": [
     [
      "price",
-     "Price down 17% since the report"
+     "Price down 18% since the report"
     ]
    ]
   },
@@ -682,12 +686,17 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 1560.54,
-   "now": 1367.67,
-   "asof": "2026-12-30",
-   "move": -0.1236,
+   "now": 1354.29,
+   "asof": "2026-12-31",
+   "move": -0.1322,
    "call_now": "Hold",
-   "rel_now": 0.1156,
-   "flags": []
+   "rel_now": 0.1267,
+   "flags": [
+    [
+     "near",
+     "Within 3 points of the Buy line at today&rsquo;s price"
+    ]
+   ]
   },
   {
    "t": "JNJ",
@@ -696,11 +705,11 @@
    "call": "Hold",
    "rated": "2026-10-22",
    "price": 267.68,
-   "now": 257.93,
-   "asof": "2026-12-30",
-   "move": -0.0364,
+   "now": 257.09,
+   "asof": "2026-12-31",
+   "move": -0.0396,
    "call_now": "Hold",
-   "rel_now": 0.1045,
+   "rel_now": 0.1081,
    "flags": []
   },
   {
@@ -710,11 +719,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 590.2,
-   "now": 634.31,
-   "asof": "2026-12-30",
-   "move": 0.0747,
+   "now": 628.87,
+   "asof": "2026-12-31",
+   "move": 0.0655,
    "call_now": "Buy",
-   "rel_now": 0.5126,
+   "rel_now": 0.5257,
    "flags": []
   },
   {
@@ -724,11 +733,11 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 697.52,
-   "now": 705.19,
-   "asof": "2026-12-30",
-   "move": 0.011,
+   "now": 703.13,
+   "asof": "2026-12-31",
+   "move": 0.008,
    "call_now": "Hold",
-   "rel_now": 0.1038,
+   "rel_now": 0.107,
    "flags": []
   },
   {
@@ -738,11 +747,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 552.53,
-   "now": 587.76,
-   "asof": "2026-12-30",
-   "move": 0.0638,
+   "now": 586.22,
+   "asof": "2026-12-31",
+   "move": 0.061,
    "call_now": "Buy",
-   "rel_now": 0.4165,
+   "rel_now": 0.4203,
    "flags": []
   },
   {
@@ -752,11 +761,11 @@
    "call": "Hold",
    "rated": "2026-10-23",
    "price": 194.745,
-   "now": 209.3,
-   "asof": "2026-12-30",
-   "move": 0.0747,
+   "now": 207.66,
+   "asof": "2026-12-31",
+   "move": 0.0663,
    "call_now": "Hold",
-   "rel_now": 0.0392,
+   "rel_now": 0.0474,
    "flags": []
   },
   {
@@ -766,11 +775,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 131.69,
-   "now": 116.08,
-   "asof": "2026-12-30",
-   "move": -0.1185,
+   "now": 115.24,
+   "asof": "2026-12-31",
+   "move": -0.1249,
    "call_now": "Buy",
-   "rel_now": 0.5608,
+   "rel_now": 0.5722,
    "flags": []
   },
   {
@@ -780,11 +789,11 @@
    "call": "Buy",
    "rated": "2026-10-22",
    "price": 162.57,
-   "now": 151.0,
-   "asof": "2026-12-30",
-   "move": -0.0712,
+   "now": 152.34,
+   "asof": "2026-12-31",
+   "move": -0.0629,
    "call_now": "Buy",
-   "rel_now": 0.4054,
+   "rel_now": 0.3931,
    "flags": []
   }
  ]
